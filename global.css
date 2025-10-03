@@ -1,0 +1,14 @@
+.menu {
+    color: white;
+    text-decoration: underline;
+    font-weight: bold;
+    background-color: red;
+    position: fixed;
+}
+
+.pie {
+    color: white;
+    font-: bold;
+    background-color: red;
+    font-size: small;
+}
